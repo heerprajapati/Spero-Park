@@ -4,7 +4,7 @@ databases:
 
 services:
   - type: web
-    name: spero-park-connect
+    name: spero-park
     runtime: python
     buildCommand: "./build.sh"
     startCommand: "gunicorn config.wsgi:application"
