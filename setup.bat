@@ -9,6 +9,6 @@ if not exist .env (
     copy .env.example .env
 )
 python manage.py migrate
-python manage.py seed_demo
+python manage.py seed_sample
 echo Setup complete! Run start.bat to launch the server.
 pause
