@@ -6,7 +6,7 @@ services:
   - type: web
     name: spero-park
     runtime: python
-    buildCommand: "./build.sh"
+    buildCommand: "bash build.sh"
     startCommand: "gunicorn config.wsgi:application"
     envVars:
       - key: DEBUG
