@@ -19,3 +19,5 @@ services:
         fromDatabase:
           name: spero-park-db
           property: connectionString
+      - key: CLOUDINARY_URL
+        sync: false
